@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "provider": "ai-cove",
+  "mode": "edit",
+  "endpoint": "https://long-api.ai-cove.com/v1/images/edits",
+  "model": "gpt-image-2",
+  "prompt": "Create a new straight-on front-facing product photograph based on this reference telephone's authentic red bakelite, proportions and handset. Remove the original rotary dial completely. The telephone body must have one centered, perfectly circular, empty recessed mounting well facing the camera, with no dial, no holes, no numbers, no center cap and no stop arm. Preserve aged red bakelite, scratches, dust, worn edges and restrained matte highlights. Symmetrical vertical mobile composition, neutral light background, no text, no logo, no watermark, no hands.",
+  "size": "1024x1536",
+  "quality": "high",
+  "output_format": "png",
+  "reference_images": [
+    {
+      "path": "/Users/dray/Code/my/demo/rotary-dial/assets/reference/red-phone.webp",
+      "sha256": "4630a9fb3fcad674ecac80f336c67b8c30d75fe5bb31c7d02e6f3cdbaf78c7ae",
+      "bytes": 268858
+    }
+  ],
+  "output": "/Users/dray/Code/my/demo/rotary-dial/assets/source/front-red-v1.png",
+  "metadata": "/Users/dray/Code/my/demo/rotary-dial/assets/source/front-red-v1.png.json",
+  "request_started_at": "2026-08-13T14:31:32+08:00",
+  "completed_at": "2026-08-13T14:32:42+08:00",
+  "attempt": 1,
+  "http_status": 200,
+  "result": {
+    "response_source": "b64_json",
+    "detected_format": "png",
+    "bytes": 2386266,
+    "sha256": "66856c4d1d5007185494c7717f5d84dee51bd31653386b3396a7f779d4b31d98"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "provider": "ai-cove",
+  "mode": "edit",
+  "endpoint": "https://long-api.ai-cove.com/v1/images/edits",
+  "model": "gpt-image-2",
+  "prompt": "Create a new straight-on front-facing product photograph based on this reference telephone's authentic aged ivory plastic, proportions and handset. Remove the original rotary dial completely. The telephone body must have one centered, perfectly circular, empty recessed mounting well facing the camera, with no dial, no holes, no numbers, no center cap and no stop arm. The interactive dial will be composited later. Preserve old yellowed plastic, dust, scratches and restrained matte highlights. Symmetrical vertical mobile composition, dark neutral tabletop, no text, no logo, no watermark, no hands.",
+  "size": "1024x1536",
+  "quality": "high",
+  "output_format": "png",
+  "reference_images": [
+    {
+      "path": "/Users/dray/Code/my/demo/rotary-dial/assets/reference/ivory-phone.webp",
+      "sha256": "e080e8ac9044fe9eaf01e884b667066da043020d8119e36cdff4f67f810dcc88",
+      "bytes": 141556
+    }
+  ],
+  "output": "/Users/dray/Code/my/demo/rotary-dial/assets/source/front-ivory-v1.png",
+  "metadata": "/Users/dray/Code/my/demo/rotary-dial/assets/source/front-ivory-v1.png.json",
+  "request_started_at": "2026-08-13T14:31:32+08:00",
+  "completed_at": "2026-08-13T14:35:55+08:00",
+  "attempt": 2,
+  "http_status": 200,
+  "result": {
+    "response_source": "b64_json",
+    "detected_format": "png",
+    "bytes": 2252311,
+    "sha256": "b8caaa0f15dca8ae5f8aff4adaba8a23f07ee74f0b34d713916115a7cca2cf66"
+  }
+}

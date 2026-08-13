@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#160f0b" />
+<title>旋转拨盘 · Rotary Dial</title>
+<link rel="stylesheet" href="styles.css?v=geometry-align-3" />
+</head>
+<body>
+<main class="scene" data-theme="bakelite">
+  <div class="scene-image" aria-hidden="true"></div>
+  <video class="reference-video" id="referenceVideo" muted loop playsinline preload="metadata" aria-label="拨盘机构参考视频"><source src="assets/reference/rotary-phone-demo.mp4" type="video/mp4"></video>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <div><span class="eyebrow">MECHANICAL STUDY 01</span><h1>老式旋转拨盘</h1></div>
+    <div class="controls">
+      <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="切换电话型号">◉</button>
+      <button class="icon-button video-button" id="videoToggle" type="button" aria-label="查看机构参考视频">▣</button>
+      <button class="icon-button" id="soundToggle" type="button" aria-label="切换声音">♫</button>
+      <button class="icon-button" id="hapticToggle" type="button" aria-label="切换触感">⌁</button>
+    </div>
+  </header>
+  <section class="dial-stage" aria-label="旋转拨盘交互区">
+    <div class="recess"></div>
+    <div class="dial-shadow"></div>
+    <div class="dial-wrap" id="dialWrap">
+      <div class="dial-surface" id="dialSurface"><div class="dial-wear"></div></div>
+      <div class="holes" id="holes"></div>
+      <div class="center-cap"><span>LOCAL</span><strong>ROTARY</strong><small>EST. 1964</small></div>
+      <div class="stop-arm"><i></i></div>
+      <div class="dial-lighting" aria-hidden="true"></div>
+      <div class="dial-jolt" id="dialJolt"></div>
+    </div>
+    <div class="paper-card"><span>号码</span><b id="numberDisplay">—</b></div>
+  </section>
+  <footer class="footer"><span><b id="modelName">黑色胶木 · 1960s</b><i id="status">按住一个孔，顺时针拨到挡片</i></span><button id="clearButton" type="button">清除</button></footer>
+</main>
+<script src="app.js?v=geometry-align-3"></script>
+</body>
+</html>

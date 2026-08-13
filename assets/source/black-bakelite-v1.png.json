@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "provider": "ai-cove",
+  "mode": "generate",
+  "endpoint": "https://long-api.ai-cove.com/v1/images/generations",
+  "model": "gpt-image-2",
+  "prompt": "A cinematic photorealistic vertical background for an interactive rotary telephone dial web demo. A vintage 1960s black bakelite desk telephone seen almost straight-on with a very slight top-down angle. The handset rests softly across the upper background, but the central rotary-dial mounting area is a large clean circular dark recess, perfectly centered, unobstructed, and intentionally empty so a precise interactive dial can be composited over it. Rich aged black bakelite with subtle scratches, fingerprints, edge wear, dust and warm reflections. Dark walnut desk, muted olive-brown wall, moody warm tungsten light from upper left, deep vignette, tactile museum-object atmosphere, shallow background falloff but the circular mounting area remains geometrically clear. Composition optimized for a 9:16 mobile screen. No existing dial, no dial holes, no numbers, no labels, no readable text, no logos, no watermark, no hands, no people, no modern electronics, no buttons, no cables crossing the center.",
+  "size": "1024x1536",
+  "quality": "high",
+  "output_format": "png",
+  "reference_images": [],
+  "output": "/Users/dray/Code/my/demo/rotary-dial/assets/source/black-bakelite-v1.png",
+  "metadata": "/Users/dray/Code/my/demo/rotary-dial/assets/source/black-bakelite-v1.png.json",
+  "request_started_at": "2026-08-13T13:32:47+08:00",
+  "completed_at": "2026-08-13T13:33:29+08:00",
+  "attempt": 1,
+  "http_status": 200,
+  "result": {
+    "response_source": "b64_json",
+    "detected_format": "png",
+    "bytes": 2081245,
+    "sha256": "6652d10a935e64da003b39e62e0c2f9af0846efa58641178a82efd4ec6c3f5cc"
+  }
+}
