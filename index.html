@@ -4,8 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
 <meta name="theme-color" content="#160f0b" />
+<meta name="description" id="metaDescription" content="A realistic interactive vintage rotary telephone dial." />
 <title>Rotary Dial Lab</title>
-<link rel="stylesheet" href="styles.css?v=i18n-1" />
+<link rel="stylesheet" href="styles.css?v=i18n-2" />
 </head>
 <body>
 <main class="scene" data-theme="bakelite">
@@ -13,7 +14,7 @@
   <video class="reference-video" id="referenceVideo" muted loop playsinline preload="metadata" aria-label="Rotary dial mechanism reference video"><source src="assets/reference/rotary-phone-demo.mp4" type="video/mp4"></video>
   <div class="grain" aria-hidden="true"></div>
   <header class="topbar">
-    <div><span class="eyebrow">MECHANICAL STUDY 01</span><h1 id="pageTitle">老式旋转拨盘</h1></div>
+    <div><span class="eyebrow" id="studyLabel">MECHANICAL STUDY 01</span><h1 id="pageTitle">老式旋转拨盘</h1><p class="intro" id="pageIntro">按住一个数字孔，顺时针拨到挡片，然后松手聆听机械回弹。</p></div>
     <div class="controls">
       <label class="language-control" aria-label="Language"><span aria-hidden="true">文</span><select id="languageSelect"></select></label>
       <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="切换电话型号">◉</button>
@@ -28,7 +29,7 @@
     <div class="dial-wrap" id="dialWrap">
       <div class="dial-surface" id="dialSurface"><div class="dial-wear"></div></div>
       <div class="holes" id="holes"></div>
-      <div class="center-cap"><span>LOCAL</span><strong>ROTARY</strong><small>EST. 1964</small></div>
+      <div class="center-cap"><span id="capTop">LOCAL</span><strong id="capMain">ROTARY</strong><small id="capBottom">EST. 1964</small></div>
       <div class="stop-arm"><i></i></div>
       <div class="dial-lighting" aria-hidden="true"></div>
       <div class="dial-jolt" id="dialJolt"></div>
@@ -37,6 +38,6 @@
   </section>
   <footer class="footer"><span><b id="modelName">黑色胶木 · 1960s</b><i id="status">按住一个孔，顺时针拨到挡片</i></span><button id="clearButton" type="button">清除</button></footer>
 </main>
-<script src="app.js?v=i18n-1"></script>
+<script src="app.js?v=i18n-2"></script>
 </body>
 </html>
